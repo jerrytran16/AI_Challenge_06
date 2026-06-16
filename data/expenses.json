@@ -1,0 +1,202 @@
+[
+  {
+    "expense_id": "EXP-001",
+    "date": "2024-01-05",
+    "benefit_type": "OUTPATIENT",
+    "sub_benefit": "Doctor Visit",
+    "amount": 1200,
+    "diagnosis": "Common cold",
+    "provider": "Bangkok Hospital",
+    "_note": "Day 4 — within 30-day OUTPATIENT waiting period → DENIED"
+  },
+  {
+    "expense_id": "EXP-002",
+    "date": "2024-02-01",
+    "benefit_type": "OUTPATIENT",
+    "sub_benefit": "Doctor Visit",
+    "amount": 1000,
+    "diagnosis": "Acute bronchitis",
+    "provider": "Bangkok Hospital",
+    "_note": "Day 31, past waiting. Full amount absorbed by deductible (2000 remaining) → DENIED"
+  },
+  {
+    "expense_id": "EXP-003",
+    "date": "2024-02-10",
+    "benefit_type": "OUTPATIENT",
+    "sub_benefit": "Doctor Visit",
+    "amount": 1500,
+    "diagnosis": "Hypertension check",
+    "provider": "Samitivej Hospital",
+    "_note": "Remaining 1000 deductible consumed; 500 eligible; 20% copay → PARTIALLY_COVERED"
+  },
+  {
+    "expense_id": "EXP-004",
+    "date": "2024-02-20",
+    "benefit_type": "OUTPATIENT",
+    "sub_benefit": "Cosmetic Surgery",
+    "amount": 5000,
+    "diagnosis": "Nose reshaping",
+    "provider": "Aesthetic Clinic",
+    "_note": "Benefit explicitly excluded under policy → DENIED"
+  },
+  {
+    "expense_id": "EXP-005",
+    "date": "2024-02-25",
+    "benefit_type": "VISION",
+    "sub_benefit": "Eye Exam",
+    "amount": 3500,
+    "diagnosis": "Myopia assessment",
+    "provider": "Vision Care Center",
+    "_note": "No waiting period, no copay, within limits → COVERED"
+  },
+  {
+    "expense_id": "EXP-006",
+    "date": "2024-03-01",
+    "benefit_type": "OUTPATIENT",
+    "sub_benefit": "Specialist",
+    "amount": 4000,
+    "diagnosis": "Cardiology consultation",
+    "provider": "BNH Hospital",
+    "_note": "Amount exceeds per-visit limit 3000; cap applied then 20% copay → PARTIALLY_COVERED"
+  },
+  {
+    "expense_id": "EXP-007",
+    "date": "2024-03-10",
+    "benefit_type": "INPATIENT",
+    "sub_benefit": "General Ward",
+    "amount": 15000,
+    "diagnosis": "Appendectomy",
+    "provider": "Bangkok Hospital",
+    "_note": "Day 69 — within 90-day INPATIENT waiting period → DENIED"
+  },
+  {
+    "expense_id": "EXP-008",
+    "date": "2024-03-15",
+    "benefit_type": "DENTAL",
+    "sub_benefit": "Tooth Extraction",
+    "amount": 1500,
+    "diagnosis": "Wisdom tooth extraction",
+    "provider": "Smile Dental Clinic",
+    "_note": "Day 74 — within 180-day DENTAL waiting period → DENIED"
+  },
+  {
+    "expense_id": "EXP-009",
+    "date": "2024-03-20",
+    "benefit_type": "OUTPATIENT",
+    "sub_benefit": "Lab Test",
+    "amount": 1800,
+    "diagnosis": "Complete blood panel",
+    "provider": "MedLab",
+    "_note": "Within sub-benefit limit 2000, deductible met, 20% copay → PARTIALLY_COVERED"
+  },
+  {
+    "expense_id": "EXP-010",
+    "date": "2024-04-05",
+    "benefit_type": "INPATIENT",
+    "sub_benefit": "General Ward",
+    "amount": 45000,
+    "diagnosis": "Pneumonia treatment",
+    "provider": "Bumrungrad Hospital",
+    "_note": "Day 95 — past 90-day waiting period; 10% copay → PARTIALLY_COVERED"
+  },
+  {
+    "expense_id": "EXP-011",
+    "date": "2024-04-20",
+    "benefit_type": "OUTPATIENT",
+    "sub_benefit": "Doctor Visit",
+    "amount": 1500,
+    "diagnosis": "Post-discharge follow-up",
+    "provider": "Bangkok Hospital",
+    "_note": "Normal claim, deductible met, 20% copay → PARTIALLY_COVERED"
+  },
+  {
+    "expense_id": "EXP-012",
+    "date": "2024-05-10",
+    "benefit_type": "VISION",
+    "sub_benefit": "Prescription Eyewear",
+    "amount": 5000,
+    "diagnosis": "Prescription glasses",
+    "provider": "Vision Care Center",
+    "_note": "Amount exceeds per-visit limit 4000; capped; annual VISION limit consumed → PARTIALLY_COVERED"
+  },
+  {
+    "expense_id": "EXP-013",
+    "date": "2024-06-01",
+    "benefit_type": "OUTPATIENT",
+    "sub_benefit": "Doctor Visit",
+    "amount": 1500,
+    "diagnosis": "Allergic rhinitis",
+    "provider": "Samitivej Hospital",
+    "_note": "Normal claim, 20% copay, draining OUTPATIENT annual limit → PARTIALLY_COVERED"
+  },
+  {
+    "expense_id": "EXP-014",
+    "date": "2024-07-20",
+    "benefit_type": "DENTAL",
+    "sub_benefit": "Orthodontics",
+    "amount": 8000,
+    "diagnosis": "Braces installation",
+    "provider": "Smile Dental Clinic",
+    "_note": "Day 201 — past 180-day waiting; but Orthodontics is excluded → DENIED"
+  },
+  {
+    "expense_id": "EXP-015",
+    "date": "2024-07-01",
+    "benefit_type": "OUTPATIENT",
+    "sub_benefit": "Doctor Visit",
+    "amount": 1500,
+    "diagnosis": "Back pain",
+    "provider": "Bangkok Hospital",
+    "_note": "Normal claim, 20% copay → PARTIALLY_COVERED"
+  },
+  {
+    "expense_id": "EXP-016",
+    "date": "2024-07-15",
+    "benefit_type": "MATERNITY",
+    "sub_benefit": "Prenatal Care",
+    "amount": 5000,
+    "diagnosis": "First trimester prenatal checkup",
+    "provider": "Bangkok Hospital",
+    "_note": "Day 196 — within 270-day MATERNITY waiting period → DENIED"
+  },
+  {
+    "expense_id": "EXP-017",
+    "date": "2024-08-01",
+    "benefit_type": "OUTPATIENT",
+    "sub_benefit": "Specialist",
+    "amount": 3000,
+    "diagnosis": "Neurology consultation",
+    "provider": "BNH Hospital",
+    "_note": "Normal specialist claim, 20% copay, continuing to drain annual limit → PARTIALLY_COVERED"
+  },
+  {
+    "expense_id": "EXP-018",
+    "date": "2024-09-01",
+    "benefit_type": "OUTPATIENT",
+    "sub_benefit": "Emergency",
+    "amount": 3000,
+    "diagnosis": "Chest pain evaluation",
+    "provider": "Bangkok Hospital",
+    "_note": "Only 2200 THB remaining in OUTPATIENT annual limit; partial coverage applied → PARTIALLY_COVERED"
+  },
+  {
+    "expense_id": "EXP-019",
+    "date": "2024-10-01",
+    "benefit_type": "OUTPATIENT",
+    "sub_benefit": "Doctor Visit",
+    "amount": 1500,
+    "diagnosis": "Routine check-up",
+    "provider": "Samitivej Hospital",
+    "_note": "OUTPATIENT annual limit fully exhausted after EXP-018 → DENIED"
+  },
+  {
+    "expense_id": "EXP-020",
+    "date": "2024-11-01",
+    "benefit_type": "DENTAL",
+    "sub_benefit": "Dental Filling",
+    "amount": 1200,
+    "diagnosis": "Cavity filling",
+    "provider": "Smile Dental Clinic",
+    "_note": "Day 305 — past 180-day DENTAL waiting; valid benefit; no copay → COVERED"
+  }
+]

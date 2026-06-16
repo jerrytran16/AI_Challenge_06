@@ -1,0 +1,59 @@
+{
+  "policy_id": "POL-2024-001",
+  "member_id": "MEM-001",
+  "start_date": "2024-01-01",
+  "end_date": "2024-12-31",
+  "deductible": 2000,
+  "benefits": {
+    "OUTPATIENT": {
+      "annual_limit": 15000,
+      "per_visit_limit": 3000,
+      "copay_percentage": 20,
+      "copay_fixed": 0,
+      "waiting_period_days": 30,
+      "exclusions": ["Cosmetic Surgery", "Dental Cleaning"],
+      "sub_benefits": {
+        "Doctor Visit": { "per_visit_limit": 1500 },
+        "Specialist":   { "per_visit_limit": 3000 },
+        "Lab Test":     { "per_visit_limit": 2000 },
+        "Emergency":    { "per_visit_limit": 3000 }
+      }
+    },
+    "INPATIENT": {
+      "annual_limit": 200000,
+      "per_visit_limit": 100000,
+      "copay_percentage": 10,
+      "copay_fixed": 0,
+      "waiting_period_days": 90,
+      "exclusions": ["Elective Surgery", "Self-Inflicted"],
+      "sub_benefits": {}
+    },
+    "DENTAL": {
+      "annual_limit": 10000,
+      "per_visit_limit": 2000,
+      "copay_percentage": 0,
+      "copay_fixed": 0,
+      "waiting_period_days": 180,
+      "exclusions": ["Orthodontics", "Cosmetic Dental"],
+      "sub_benefits": {}
+    },
+    "VISION": {
+      "annual_limit": 8000,
+      "per_visit_limit": 4000,
+      "copay_percentage": 0,
+      "copay_fixed": 0,
+      "waiting_period_days": 0,
+      "exclusions": [],
+      "sub_benefits": {}
+    },
+    "MATERNITY": {
+      "annual_limit": 60000,
+      "per_visit_limit": 60000,
+      "copay_percentage": 0,
+      "copay_fixed": 0,
+      "waiting_period_days": 270,
+      "exclusions": [],
+      "sub_benefits": {}
+    }
+  }
+}

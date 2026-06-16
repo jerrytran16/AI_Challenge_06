@@ -1,0 +1,234 @@
+{
+  "results": [
+    {
+      "expense_id": "EXP-001",
+      "submitted_amount": 1200.0,
+      "covered_amount": 0.0,
+      "copay_amount": 0.0,
+      "member_pays": 1200.0,
+      "decision": "DENIED",
+      "reason": "Waiting period not satisfied. Required: 30 days. Elapsed: 4 days since policy start.",
+      "remaining_annual_limit": 15000,
+      "remaining_visit_limit": 3000
+    },
+    {
+      "expense_id": "EXP-002",
+      "submitted_amount": 1000.0,
+      "covered_amount": 0.0,
+      "copay_amount": 0.0,
+      "member_pays": 1000.0,
+      "decision": "DENIED",
+      "reason": "Full amount applied to annual deductible (1,000.00 THB). No benefit payable until deductible is met (remaining: 1,000.00 THB).",
+      "remaining_annual_limit": 15000.0,
+      "remaining_visit_limit": 1500
+    },
+    {
+      "expense_id": "EXP-003",
+      "submitted_amount": 1500.0,
+      "covered_amount": 400.0,
+      "copay_amount": 100.0,
+      "member_pays": 1100.0,
+      "decision": "PARTIALLY_COVERED",
+      "reason": "Annual deductible applied: 1,000.00 THB. 20% copay applied: 100.00 THB. Covered: 400.00 THB. Member pays: 1,100.00 THB.",
+      "remaining_annual_limit": 14500.0,
+      "remaining_visit_limit": 1500
+    },
+    {
+      "expense_id": "EXP-004",
+      "submitted_amount": 5000.0,
+      "covered_amount": 0.0,
+      "copay_amount": 0.0,
+      "member_pays": 5000.0,
+      "decision": "DENIED",
+      "reason": "'Cosmetic Surgery' is explicitly excluded under OUTPATIENT benefits.",
+      "remaining_annual_limit": 14500.0,
+      "remaining_visit_limit": 3000
+    },
+    {
+      "expense_id": "EXP-005",
+      "submitted_amount": 3500.0,
+      "covered_amount": 3500.0,
+      "copay_amount": 0.0,
+      "member_pays": 0.0,
+      "decision": "COVERED",
+      "reason": "Fully covered: 3,500.00 THB.",
+      "remaining_annual_limit": 4500.0,
+      "remaining_visit_limit": 4000
+    },
+    {
+      "expense_id": "EXP-006",
+      "submitted_amount": 4000.0,
+      "covered_amount": 2400.0,
+      "copay_amount": 600.0,
+      "member_pays": 1600.0,
+      "decision": "PARTIALLY_COVERED",
+      "reason": "Per-visit limit capped at 3,000.00 THB (submitted: 4,000.00 THB). 20% copay applied: 600.00 THB. Covered: 2,400.00 THB. Member pays: 1,600.00 THB.",
+      "remaining_annual_limit": 11500.0,
+      "remaining_visit_limit": 3000
+    },
+    {
+      "expense_id": "EXP-007",
+      "submitted_amount": 15000.0,
+      "covered_amount": 0.0,
+      "copay_amount": 0.0,
+      "member_pays": 15000.0,
+      "decision": "DENIED",
+      "reason": "Waiting period not satisfied. Required: 90 days. Elapsed: 69 days since policy start.",
+      "remaining_annual_limit": 200000,
+      "remaining_visit_limit": 100000
+    },
+    {
+      "expense_id": "EXP-008",
+      "submitted_amount": 1500.0,
+      "covered_amount": 0.0,
+      "copay_amount": 0.0,
+      "member_pays": 1500.0,
+      "decision": "DENIED",
+      "reason": "Waiting period not satisfied. Required: 180 days. Elapsed: 74 days since policy start.",
+      "remaining_annual_limit": 10000,
+      "remaining_visit_limit": 2000
+    },
+    {
+      "expense_id": "EXP-009",
+      "submitted_amount": 1800.0,
+      "covered_amount": 1440.0,
+      "copay_amount": 360.0,
+      "member_pays": 360.0,
+      "decision": "PARTIALLY_COVERED",
+      "reason": "20% copay applied: 360.00 THB. Covered: 1,440.00 THB. Member pays: 360.00 THB.",
+      "remaining_annual_limit": 9700.0,
+      "remaining_visit_limit": 2000
+    },
+    {
+      "expense_id": "EXP-010",
+      "submitted_amount": 45000.0,
+      "covered_amount": 40500.0,
+      "copay_amount": 4500.0,
+      "member_pays": 4500.0,
+      "decision": "PARTIALLY_COVERED",
+      "reason": "10% copay applied: 4,500.00 THB. Covered: 40,500.00 THB. Member pays: 4,500.00 THB.",
+      "remaining_annual_limit": 155000.0,
+      "remaining_visit_limit": 100000
+    },
+    {
+      "expense_id": "EXP-011",
+      "submitted_amount": 1500.0,
+      "covered_amount": 1200.0,
+      "copay_amount": 300.0,
+      "member_pays": 300.0,
+      "decision": "PARTIALLY_COVERED",
+      "reason": "20% copay applied: 300.00 THB. Covered: 1,200.00 THB. Member pays: 300.00 THB.",
+      "remaining_annual_limit": 8200.0,
+      "remaining_visit_limit": 1500
+    },
+    {
+      "expense_id": "EXP-012",
+      "submitted_amount": 5000.0,
+      "covered_amount": 4000.0,
+      "copay_amount": 0.0,
+      "member_pays": 1000.0,
+      "decision": "PARTIALLY_COVERED",
+      "reason": "Per-visit limit capped at 4,000.00 THB (submitted: 5,000.00 THB). Covered: 4,000.00 THB. Member pays: 1,000.00 THB.",
+      "remaining_annual_limit": 500.0,
+      "remaining_visit_limit": 4000
+    },
+    {
+      "expense_id": "EXP-013",
+      "submitted_amount": 1500.0,
+      "covered_amount": 1200.0,
+      "copay_amount": 300.0,
+      "member_pays": 300.0,
+      "decision": "PARTIALLY_COVERED",
+      "reason": "20% copay applied: 300.00 THB. Covered: 1,200.00 THB. Member pays: 300.00 THB.",
+      "remaining_annual_limit": 6700.0,
+      "remaining_visit_limit": 1500
+    },
+    {
+      "expense_id": "EXP-015",
+      "submitted_amount": 1500.0,
+      "covered_amount": 1200.0,
+      "copay_amount": 300.0,
+      "member_pays": 300.0,
+      "decision": "PARTIALLY_COVERED",
+      "reason": "20% copay applied: 300.00 THB. Covered: 1,200.00 THB. Member pays: 300.00 THB.",
+      "remaining_annual_limit": 5200.0,
+      "remaining_visit_limit": 1500
+    },
+    {
+      "expense_id": "EXP-016",
+      "submitted_amount": 5000.0,
+      "covered_amount": 0.0,
+      "copay_amount": 0.0,
+      "member_pays": 5000.0,
+      "decision": "DENIED",
+      "reason": "Waiting period not satisfied. Required: 270 days. Elapsed: 196 days since policy start.",
+      "remaining_annual_limit": 60000,
+      "remaining_visit_limit": 60000
+    },
+    {
+      "expense_id": "EXP-014",
+      "submitted_amount": 8000.0,
+      "covered_amount": 0.0,
+      "copay_amount": 0.0,
+      "member_pays": 8000.0,
+      "decision": "DENIED",
+      "reason": "'Orthodontics' is explicitly excluded under DENTAL benefits.",
+      "remaining_annual_limit": 10000,
+      "remaining_visit_limit": 2000
+    },
+    {
+      "expense_id": "EXP-017",
+      "submitted_amount": 3000.0,
+      "covered_amount": 2400.0,
+      "copay_amount": 600.0,
+      "member_pays": 600.0,
+      "decision": "PARTIALLY_COVERED",
+      "reason": "20% copay applied: 600.00 THB. Covered: 2,400.00 THB. Member pays: 600.00 THB.",
+      "remaining_annual_limit": 2200.0,
+      "remaining_visit_limit": 3000
+    },
+    {
+      "expense_id": "EXP-018",
+      "submitted_amount": 3000.0,
+      "covered_amount": 1760.0,
+      "copay_amount": 440.0,
+      "member_pays": 1240.0,
+      "decision": "PARTIALLY_COVERED",
+      "reason": "Annual limit partially remaining: only 2,200.00 THB available for coverage. 20% copay applied: 440.00 THB. Covered: 1,760.00 THB. Member pays: 1,240.00 THB.",
+      "remaining_annual_limit": 0.0,
+      "remaining_visit_limit": 3000
+    },
+    {
+      "expense_id": "EXP-019",
+      "submitted_amount": 1500.0,
+      "covered_amount": 0.0,
+      "copay_amount": 0.0,
+      "member_pays": 1500.0,
+      "decision": "DENIED",
+      "reason": "Annual limit for OUTPATIENT has been fully exhausted (limit: 15,000.00 THB).",
+      "remaining_annual_limit": 0.0,
+      "remaining_visit_limit": 3000
+    },
+    {
+      "expense_id": "EXP-020",
+      "submitted_amount": 1200.0,
+      "covered_amount": 1200.0,
+      "copay_amount": 0.0,
+      "member_pays": 0.0,
+      "decision": "COVERED",
+      "reason": "Fully covered: 1,200.00 THB.",
+      "remaining_annual_limit": 8800.0,
+      "remaining_visit_limit": 2000
+    }
+  ],
+  "remaining_limits": {
+    "OUTPATIENT": 0.0,
+    "INPATIENT": 155000.0,
+    "DENTAL": 8800.0,
+    "VISION": 500.0,
+    "MATERNITY": 60000
+  },
+  "total_submitted": 110700.0,
+  "total_covered": 61200.0,
+  "total_member_pays": 49500.0
+}
